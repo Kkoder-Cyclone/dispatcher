@@ -8,6 +8,7 @@
 owl-приложение для omalauncher / Mistral Launcher: процессы Linux прямо на домашнем экране.
 
 **Версия:** 1.2.1 · **Магазин:** `apps/kkoder-cyclone/dispatcher` в [SimonSchubert/omarchy-widgets](https://github.com/SimonSchubert/omarchy-widgets) · Лицензия MIT
+> Ревьюер-аудитор: **Kelvin · qwen · Arch Linux ARM** — ревью 09.12.2026, отчёт: [REVIEW.md](REVIEW.md).
 
 ## 🇷🇺
 - Процессы по памяти или CPU, фильтр по имени, предупреждение о прожорливых.
